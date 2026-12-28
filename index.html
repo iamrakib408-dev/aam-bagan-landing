@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Aam Bagan mangoes</title>
+<meta name="claude:search" content="A one-page landing page for a sample mango orchard shop. Visitors see the season calendar by variety, how ordering works, box sizes and contact details. Mango yellow and leaf green, with an illustrated branch of hanging mangoes. Also: product website, farm shop homepage, small business site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@700;800&family=Hind+Siliguri:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--sun:light-dark(#ffc02e,#143d2b);--bg:light-dark(#fff,#0b2419);--ink:light-dark(#123524,#fdf3d6);--leaf:light-dark(#14532f,#1d5a3a);--disc:light-dark(#ffdc7a,#1f5439);--hot:#d8321f;--bar:light-dark(#f58a1f,#ffb02e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.big{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,52px);font-weight:800}h2{font-size:clamp(32px,4.4vw,42px)}h3{font-size:23px}
+p{margin:0;max-width:60ch}a{color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.band{padding:clamp(44px,6vw,80px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.sun{background:var(--sun)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;padding:12px max(5vw,16px,calc((100vw - 1240px)/2))}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+.logo{font-size:25px;font-weight:800!important;margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;overflow:hidden}
+.copy{padding:24px 16px 56px max(5vw,16px,calc((100vw - 1240px)/2));display:grid;gap:20px;justify-items:start}
+.hero svg{overflow:visible;display:block;width:100%;height:auto}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:26px;background:var(--hot);color:#fff;font-weight:600;text-decoration:none}.btn:hover{background:#b82616}
+.head{display:grid;gap:10px;margin-bottom:32px}
+.row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:center;padding:9px 0}
+.row b{font-size:18px}.track{background:linear-gradient(90deg,transparent 24.9%,color-mix(in srgb,var(--ink) 18%,transparent) 25% 25.3%,transparent 25.4% 49.9%,color-mix(in srgb,var(--ink) 18%,transparent) 50% 50.3%,transparent 50.4% 74.9%,color-mix(in srgb,var(--ink) 18%,transparent) 75% 75.3%,transparent 75.4%)}
+.track i{display:block;height:34px;border-radius:17px;background:var(--bar)}
+.months{display:grid;grid-template-columns:repeat(4,1fr);font-weight:600}
+.row small{display:block;font-size:14px;line-height:1.3}
+.leaf{background:var(--leaf);color:#fff}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.three h3{margin-bottom:8px}
+.box{display:grid;gap:4px;align-content:start}.big{font-size:clamp(56px,8vw,88px);font-weight:800}
+.order{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.order dl{margin:0;display:grid;gap:14px}dt{font-size:15px}dd{margin:0;font-size:21px;font-weight:600;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px,calc((100vw - 1240px)/2));font-size:15px}
+@media(max-width:640px){.hero,.three,.order{grid-template-columns:minmax(0,1fr)}.copy{padding:16px max(5vw,16px) 0}.hero svg{max-height:380px}.row{grid-template-columns:96px minmax(0,1fr);gap:10px}nav a:not(.logo){font-size:16px}.logo{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="sun">
+<nav><a class="logo" href="#top">Aam Bagan</a><a href="#season">Season</a><a href="#how">How it works</a><a href="#boxes">Boxes</a><a href="#order">Order</a></nav>
+<div class="hero" id="top"><div class="copy"><h1>Rajshahi mangoes, picked for your order</h1>
+<p>We harvest after you order, pack the same day, and send the box straight from the orchard to your door.</p>
+<a class="btn" href="#order">Order a box</a></div>
+<svg viewBox="0 0 640 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ripe mangoes hanging from a leafy branch">
+<defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#f47a1c"/></linearGradient>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f8f4e"/><stop offset="1" stop-color="#176338"/></linearGradient>
+<path id="mp" d="M0 0C46-6 84 34 82 92C80 152 40 196-6 192C-58 188-82 140-74 88C-67 40-40 6 0 0Z"/><clipPath id="c"><use href="#mp"/></clipPath>
+<g id="mango"><path d="M0 4C2-30-4-60 0-110" fill="none" stroke="#5b3a1e" stroke-width="7"/><use href="#mp" fill="url(#m)"/><g clip-path="url(#c)"><path d="M-90 60C-60-10-10-20 30-10C-20 20-50 70-52 150L-90 160Z" fill="#e2452b" opacity=".75"/><path d="M90 40C80 130 40 180-40 176L0 210H100Z" fill="#d9600f" opacity=".6"/></g><path d="M34 34C52 50 60 74 58 98" fill="none" stroke="#fff3c4" stroke-width="10" stroke-linecap="round"/></g>
+<g id="lf"><path d="M0 0C50-46 140-44 200 6C140 40 50 40 0 0Z" fill="url(#l)"/><path d="M0 0C60-46 140-44 200 6C130-8 60-8 0 0Z" fill="#54b268" opacity=".55"/><path d="M4 0C70-6 130-4 194 6" fill="none" stroke="#0f4a29" stroke-width="3"/></g></defs>
+<circle cx="350" cy="300" r="245" fill="var(--disc)"/>
+<path d="M660 40C520 60 420 96 300 92C220 90 150 70 90 84" fill="none" stroke="#5b3a1e" stroke-width="20" stroke-linecap="round"/><path d="M660 34C520 54 420 90 300 86" fill="none" stroke="#8a5a30" stroke-width="5"/>
+<use href="#lf" transform="translate(470 74) rotate(62)"/><use href="#lf" transform="translate(250 88) rotate(118) scale(.9)"/><use href="#lf" transform="translate(560 60) rotate(75) scale(.9)"/>
+<use href="#mango" transform="translate(210 226) scale(.92) rotate(5)"/><use href="#mango" transform="translate(500 210) scale(.95) rotate(-6)"/><use href="#mango" transform="translate(356 256) scale(1.3)"/>
+<use href="#lf" transform="translate(340 92) rotate(24) scale(.95)"/><use href="#lf" transform="translate(330 92) rotate(152)"/><use href="#lf" transform="translate(120 82) rotate(100) scale(.75)"/><use href="#lf" transform="translate(110 82) rotate(196) scale(.7)"/><use href="#lf" transform="translate(440 76) rotate(-22) scale(.9)"/><use href="#lf" transform="translate(290 88) rotate(-150) scale(.8)"/><use href="#lf" transform="translate(280 88) rotate(-35) scale(.75)"/>
+</svg></div></header>
+<main>
+<section class="band" id="season"><div class="head"><h2>Five varieties, one after another</h2><p>Dates are approximate and shift a little with the weather each year.</p></div>
+<div class="row"><span></span><div class="months"><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span></div></div><div id="cal"></div></section>
+<section class="band leaf" id="how"><div class="head"><h2>From branch to door</h2></div><div class="three">
+<div><h3>You choose</h3><p>Pick a variety that is in season and a box size. We confirm the picking date.</p></div>
+<div><h3>We pick</h3><p>Mangoes are cut by hand with the stem on, when they are mature but still firm.</p></div>
+<div><h3>They ripen at home</h3><p>Keep them at room temperature for a few days. Chill only once they smell sweet.</p></div></div></section>
+<section class="band" id="boxes"><div class="head"><h2>Pick your box</h2></div><div class="three">
+<div class="box"><span class="big">5 kg</span><h3>Taster</h3><p>One variety, for a small household.</p></div>
+<div class="box"><span class="big">10 kg</span><h3>Family</h3><p>One variety, or two when seasons overlap.</p></div>
+<div class="box"><span class="big">20 kg</span><h3>Sharing</h3><p>For relatives, offices and pickle makers.</p></div></div></section>
+<section class="band sun" id="order"><div class="order"><div class="head" style="margin:0"><h2>Tell us the variety, box and address</h2><p>Call or write, and we will reply with the price and next picking date.</p></div>
+<dl><div><dt>Phone</dt><dd>555-0142</dd></div><div><dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd></div></dl></div></section>
+</main><footer class="leaf">Aam Bagan, Rajshahi. Sample brand and contact details, ready to be replaced with yours.</footer>
+<script>{const d=[["Gopalbhog","Late May",16,9],["Himsagar","Early to late June",25,21],["Langra","Mid June to early July",36,19],["Amrapali","Late June to late July",44,28],["Fazli","July to mid August",55,33]];
+document.getElementById("cal").innerHTML=d.map(([n,t,s,w])=>`<div class="row"><div><b>${n}</b><small>${t}</small></div><div class="track"><i style="margin-left:${s}%;width:${w}%"></i></div></div>`).join("")}</script>
+</body></html>
